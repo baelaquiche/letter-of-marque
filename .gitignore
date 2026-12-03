@@ -1,0 +1,34 @@
+# Java / Maven
+*.class
+*.jar
+*.war
+*.ear
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment & secrets
+.env
+.env.local
+*.log
+
+# Docker
+docker-compose.override.yml
+
+# Build outputs
+build/
+out/
+bin/
+gen/
