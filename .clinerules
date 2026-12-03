@@ -1,0 +1,9 @@
+# Cline Master Routing & Memory Bank Rules
+
+1. **Session Start:** Always read `.ai-context/ACTIVE_CONTEXT.md` and `.ai-context/AI_WORKFLOW.md` first before taking any action.
+2. **Context Routing (Load Only When Relevant):**
+   - Product scope & features → `.ai-context/PRODUCT_OWNER.md`
+   - System design & Docker/HDD layout → `.ai-context/ARCHITECTURE.md`
+   - Coding standards & forbidden patterns → `.ai-context/CONSTRAINTS.md`
+   - Endpoints & payloads → `.ai-context/DATA_AND_API.md`
+3. **Sync After Approval:** Never change APIs, schemas, or architecture without explicit user approval (`ok` / `leokézva`). Once approved, update `ACTIVE_CONTEXT.md` (and `ADR.md` / `DATA_AND_API.md` if affected) in the same step.
