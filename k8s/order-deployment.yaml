@@ -1,0 +1,36 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: order-service
+  labels:
+    app: order
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: order
+  template:
+    metadata:
+      labels:
+        app: order
+    spec:
+      containers:
+      - name: order
+        image: ghcr.io/YOUR_USERNAME/order-service:latest
+        ports:
+        - containerPort: 8080
+        env:
+        - name: SPRING_DATASOURCE_URL
+          value: "jdbc:postgresql://postgres:5432/orderdb"
+        - name: SPRING_DATASOURCE_USERNAME
+          value: "appuser"
+        - name: SPRING_DATASOURCE_PASSWORD
+          value: "apppass"
+        - name: FAULT_IDOR_ORDERS
+          value: "false"
+        - name: FAULT_TRUST_CLIENT_PRICE
+          value: "false"
+        - name: FAULT_COUPON_NO_LOCK
+          value: "false"
+        - name: FAULT_WEBHOOK_UNSIGNED
+          value: "false"
