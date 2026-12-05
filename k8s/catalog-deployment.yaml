@@ -16,6 +16,11 @@ spec:
     spec:
       containers:
       - name: catalog
-        image: ghcr.io/baelaquiche/catalog-service:latest
+        image: ghcr.io/YOUR_USERNAME/catalog-service:latest
         ports:
         - containerPort: 8080
+        envFrom:
+        - configMapRef:
+            name: catalog-config
+        - secretRef:
+            name: catalog-secrets

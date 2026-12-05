@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: order-config
+data:
+  SPRING_DATASOURCE_URL: "jdbc:postgresql://postgres:5432/orderdb"
+  SPRING_DATASOURCE_USERNAME: "appuser"
+  FAULT_IDOR_ORDERS: "false"
+  FAULT_TRUST_CLIENT_PRICE: "false"
+  FAULT_COUPON_NO_LOCK: "false"
+  FAULT_WEBHOOK_UNSIGNED: "false"

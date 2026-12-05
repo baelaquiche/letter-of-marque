@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: catalog-config
+data:
+  SPRING_DATASOURCE_URL: "jdbc:postgresql://postgres:5432/catalogdb"
+  SPRING_DATASOURCE_USERNAME: "appuser"
+  FAULT_SQLI_SEARCH: "false"
